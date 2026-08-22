@@ -8,3 +8,6 @@ joblib
 pillow
 pytesseract
 openai-whisper
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
